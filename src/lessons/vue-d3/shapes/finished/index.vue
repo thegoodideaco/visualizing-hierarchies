@@ -72,7 +72,7 @@ export default {
     display: grid;
   }
 
-  /deep/ circle {
+  ::v-deep circle {
     fill: green;
     stroke: #fff;
     stroke-width: 3;
